@@ -1,0 +1,145 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:200 (message)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      The target system is: Generic -  - 
+      The host system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: C:/Tools/ARMCT5.01/94/bin/armcc.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "__image.axf"
+      
+      The C compiler identification is ARMCC, found in:
+        E:/Project/PardakhtSabz/T3R/apapt3r-pna_git/t3-rtos-pna/src/platform/rtos/lvglresourceBase/build/CMakeFiles/3.31.7/CompilerIdC/CMakeCCompilerId.o
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: C:/Tools/ARMCT5.01/94/bin/armcc.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.o"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "__image.axf"
+      
+      The CXX compiler identification is ARMCC, found in:
+        E:/Project/PardakhtSabz/T3R/apapt3r-pna_git/t3-rtos-pna/src/platform/rtos/lvglresourceBase/build/CMakeFiles/3.31.7/CompilerIdCXX/CMakeCXXCompilerId.o
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:15 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "E:/Project/PardakhtSabz/T3R/apapt3r-pna_git/t3-rtos-pna/src/platform/rtos/lvglresourceBase/build/CMakeFiles/CMakeScratch/TryCompile-qik71c"
+      binary: "E:/Project/PardakhtSabz/T3R/apapt3r-pna_git/t3-rtos-pna/src/platform/rtos/lvglresourceBase/build/CMakeFiles/CMakeScratch/TryCompile-qik71c"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'E:/Project/PardakhtSabz/T3R/apapt3r-pna_git/t3-rtos-pna/src/platform/rtos/lvglresourceBase/build/CMakeFiles/CMakeScratch/TryCompile-qik71c'
+        
+        Run Build Command(s): C:/PROGRA~1/CMake/bin/ninja.exe -v cmTC_028f8
+        [1/2] C:\\Tools\\ARMCT5.01\\94\\bin\\armcc.exe    --depend=CMakeFiles\\cmTC_028f8.dir\\CMakeCCompilerABI.o.d --depend_single_line --no_depend_system_headers -o CMakeFiles\\cmTC_028f8.dir\\CMakeCCompilerABI.o -c "C:\\Program Files\\CMake\\share\\cmake-3.31\\Modules\\CMakeCCompilerABI.c"
+        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\Tools\\ARMCT5.01\\94\\bin\\armlink.exe    CMakeFiles\\cmTC_028f8.dir\\CMakeCCompilerABI.o -o cmTC_028f8.elf --list cmTC_028f8.elf.map && cd ."
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(armlink\\.exe|;ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(armlink\\.exe|;ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:15 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "E:/Project/PardakhtSabz/T3R/apapt3r-pna_git/t3-rtos-pna/src/platform/rtos/lvglresourceBase/build/CMakeFiles/CMakeScratch/TryCompile-8xbxtj"
+      binary: "E:/Project/PardakhtSabz/T3R/apapt3r-pna_git/t3-rtos-pna/src/platform/rtos/lvglresourceBase/build/CMakeFiles/CMakeScratch/TryCompile-8xbxtj"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'E:/Project/PardakhtSabz/T3R/apapt3r-pna_git/t3-rtos-pna/src/platform/rtos/lvglresourceBase/build/CMakeFiles/CMakeScratch/TryCompile-8xbxtj'
+        
+        Run Build Command(s): C:/PROGRA~1/CMake/bin/ninja.exe -v cmTC_ec51b
+        [1/2] C:\\Tools\\ARMCT5.01\\94\\bin\\armcc.exe    --depend=CMakeFiles\\cmTC_ec51b.dir\\CMakeCXXCompilerABI.o.d --depend_single_line --no_depend_system_headers -o CMakeFiles\\cmTC_ec51b.dir\\CMakeCXXCompilerABI.o -c "C:\\Program Files\\CMake\\share\\cmake-3.31\\Modules\\CMakeCXXCompilerABI.cpp"
+        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\Tools\\ARMCT5.01\\94\\bin\\armlink.exe    CMakeFiles\\cmTC_ec51b.dir\\CMakeCXXCompilerABI.o -o cmTC_ec51b.elf --list cmTC_ec51b.elf.map && cd ."
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:15 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(armlink\\.exe|;ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(armlink\\.exe|;ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+...

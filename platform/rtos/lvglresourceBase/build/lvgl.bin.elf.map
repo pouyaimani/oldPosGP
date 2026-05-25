@@ -1,0 +1,228 @@
+ARM Linker, 5.03 [Build 76] 
+
+==============================================================================
+
+Section Cross References
+
+    back_nfc.o(.constdata) refers to back_nfc.o(.constdata) for back_nfc_map
+    back_swipe.o(.constdata) refers to back_swipe.o(.constdata) for back_swipe_map
+    battery_charg.o(.constdata) refers to battery_charg.o(.constdata) for battery_charg_map
+    lvgl_resource.o(i.lvgl_resource_get) refers to strcmp.o(.text) for strcmp
+    lvgl_resource.o(i.lvgl_resource_get) refers to lvgl_resource.o(.constdata) for .constdata
+    lvgl_resource.o(.ARM.__AT_0x011D8200) refers to lvgl_resource.o(i.lvgl_resource_get) for lvgl_resource_get
+    lvgl_resource.o(.constdata) refers to splash_pna.o(.constdata) for splash_pna
+    lvgl_resource.o(.constdata) refers to back_swipe.o(.constdata) for back_swipe
+    lvgl_resource.o(.constdata) refers to back_nfc.o(.constdata) for back_nfc
+    lvgl_resource.o(.constdata) refers to battery_charg.o(.constdata) for battery_charg
+    lvgl_resource.o(.constdata) refers to sndOn.o(.constdata) for sndOn
+    lvgl_resource.o(.constdata) refers to sndOff.o(.constdata) for sndOff
+    lvgl_resource.o(.constdata) refers to send_rec.o(.constdata) for send_rec
+    lvgl_resource.o(.constdata) refers to op_mci.o(.constdata) for op_mci
+    lvgl_resource.o(.constdata) refers to op_mtn.o(.constdata) for op_mtn
+    lvgl_resource.o(.constdata) refers to op_rightel.o(.constdata) for op_rightel
+    lvgl_resource.o(.constdata) refers to op_shatel.o(.constdata) for op_shatel
+    op_mci.o(.constdata) refers to op_mci.o(.constdata) for op_mci_map
+    op_mtn.o(.constdata) refers to op_mtn.o(.constdata) for op_mtn_map
+    op_rightel.o(.constdata) refers to op_rightel.o(.constdata) for op_rightel_map
+    op_shatel.o(.constdata) refers to op_shatel.o(.constdata) for op_shatel_map
+    send_rec.o(.constdata) refers to send_rec.o(.constdata) for send_rec_map
+    sndOff.o(.constdata) refers to sndOff.o(.constdata) for sndOff_map
+    sndOn.o(.constdata) refers to sndOn.o(.constdata) for sndOn_map
+    splash_pna.o(.constdata) refers to splash_pna.o(.constdata) for splash_pna_map
+
+
+==============================================================================
+
+Image Symbol Table
+
+    Local Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    ../clib/string.c                         0x00000000   Number         0  strcmp.o ABSOLUTE
+    E:\Project\PardakhtSabz\T3R\apapt3r-pna_git\t3-rtos-pna\src\platform\rtos\lvglresourceBase\src\back_nfc.c 0x00000000   Number         0  back_nfc.o ABSOLUTE
+    E:\Project\PardakhtSabz\T3R\apapt3r-pna_git\t3-rtos-pna\src\platform\rtos\lvglresourceBase\src\back_swipe.c 0x00000000   Number         0  back_swipe.o ABSOLUTE
+    E:\Project\PardakhtSabz\T3R\apapt3r-pna_git\t3-rtos-pna\src\platform\rtos\lvglresourceBase\src\battery_charg.c 0x00000000   Number         0  battery_charg.o ABSOLUTE
+    E:\Project\PardakhtSabz\T3R\apapt3r-pna_git\t3-rtos-pna\src\platform\rtos\lvglresourceBase\src\lvgl_resource.c 0x00000000   Number         0  lvgl_resource.o ABSOLUTE
+    E:\Project\PardakhtSabz\T3R\apapt3r-pna_git\t3-rtos-pna\src\platform\rtos\lvglresourceBase\src\op_mci.c 0x00000000   Number         0  op_mci.o ABSOLUTE
+    E:\Project\PardakhtSabz\T3R\apapt3r-pna_git\t3-rtos-pna\src\platform\rtos\lvglresourceBase\src\op_mtn.c 0x00000000   Number         0  op_mtn.o ABSOLUTE
+    E:\Project\PardakhtSabz\T3R\apapt3r-pna_git\t3-rtos-pna\src\platform\rtos\lvglresourceBase\src\op_rightel.c 0x00000000   Number         0  op_rightel.o ABSOLUTE
+    E:\Project\PardakhtSabz\T3R\apapt3r-pna_git\t3-rtos-pna\src\platform\rtos\lvglresourceBase\src\op_shatel.c 0x00000000   Number         0  op_shatel.o ABSOLUTE
+    E:\Project\PardakhtSabz\T3R\apapt3r-pna_git\t3-rtos-pna\src\platform\rtos\lvglresourceBase\src\send_rec.c 0x00000000   Number         0  send_rec.o ABSOLUTE
+    E:\Project\PardakhtSabz\T3R\apapt3r-pna_git\t3-rtos-pna\src\platform\rtos\lvglresourceBase\src\sndOff.c 0x00000000   Number         0  sndOff.o ABSOLUTE
+    E:\Project\PardakhtSabz\T3R\apapt3r-pna_git\t3-rtos-pna\src\platform\rtos\lvglresourceBase\src\sndOn.c 0x00000000   Number         0  sndOn.o ABSOLUTE
+    E:\Project\PardakhtSabz\T3R\apapt3r-pna_git\t3-rtos-pna\src\platform\rtos\lvglresourceBase\src\splash_pna.c 0x00000000   Number         0  splash_pna.o ABSOLUTE
+    dc.s                                     0x00000000   Number         0  dc.o ABSOLUTE
+    .ARM.__AT_0x011D8000                     0x011d8000   Section       20  lvgl_resource.o(.ARM.__AT_0x011D8000)
+    .text                                    0x011d8014   Section        0  strcmp.o(.text)
+    i.lvgl_resource_get                      0x011d809c   Section        0  lvgl_resource.o(i.lvgl_resource_get)
+    .constdata                               0x011d80d8   Section       12  back_nfc.o(.constdata)
+    .constdata                               0x011d80e4   Section       12  back_swipe.o(.constdata)
+    .constdata                               0x011d80f0   Section       12  battery_charg.o(.constdata)
+    .constdata                               0x011d80fc   Section       12  op_mci.o(.constdata)
+    .constdata                               0x011d8108   Section       12  op_mtn.o(.constdata)
+    .constdata                               0x011d8114   Section       12  op_rightel.o(.constdata)
+    .constdata                               0x011d8120   Section       12  op_shatel.o(.constdata)
+    .constdata                               0x011d812c   Section       12  send_rec.o(.constdata)
+    .constdata                               0x011d8138   Section       12  sndOff.o(.constdata)
+    .constdata                               0x011d8144   Section       12  sndOn.o(.constdata)
+    .constdata                               0x011d8150   Section       12  splash_pna.o(.constdata)
+    .ARM.__AT_0x011D8200                     0x011d8200   Section        4  lvgl_resource.o(.ARM.__AT_0x011D8200)
+    .constdata                               0x011d8204   Section    153600  back_nfc.o(.constdata)
+    .constdata                               0x011fda04   Section    153600  back_swipe.o(.constdata)
+    .constdata                               0x01223204   Section     1200  battery_charg.o(.constdata)
+    .constdata                               0x012236b4   Section      264  lvgl_resource.o(.constdata)
+    table                                    0x012236b4   Data         264  lvgl_resource.o(.constdata)
+    .constdata                               0x012237bc   Section      722  op_mci.o(.constdata)
+    .constdata                               0x01223a8e   Section      722  op_mtn.o(.constdata)
+    .constdata                               0x01223d60   Section      722  op_rightel.o(.constdata)
+    .constdata                               0x01224032   Section      800  op_shatel.o(.constdata)
+    .constdata                               0x01224352   Section     1323  send_rec.o(.constdata)
+    .constdata                               0x0122487d   Section     1200  sndOff.o(.constdata)
+    .constdata                               0x01224d2d   Section     1200  sndOn.o(.constdata)
+    .constdata                               0x012251dd   Section    153600  splash_pna.o(.constdata)
+
+    Global Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    BuildAttributes$$THM_ISAv3M$S$PE$A:L22$X:L11$S22$IEEE1$IW$USESV6$~STKCKD$USESV7$~SHL$OSPACE$ROPI$EBA8$STANDARDLIB$REQ8$PRES8$EABIv2 0x00000000   Number         0  anon$$obj.o ABSOLUTE
+    ver                                      0x011d8000   Data          20  lvgl_resource.o(.ARM.__AT_0x011D8000)
+    strcmp                                   0x011d8015   Thumb Code   132  strcmp.o(.text)
+    lvgl_resource_get                        0x011d809d   Thumb Code    56  lvgl_resource.o(i.lvgl_resource_get)
+    back_nfc                                 0x011d80d8   Data          12  back_nfc.o(.constdata)
+    back_swipe                               0x011d80e4   Data          12  back_swipe.o(.constdata)
+    battery_charg                            0x011d80f0   Data          12  battery_charg.o(.constdata)
+    op_mci                                   0x011d80fc   Data          12  op_mci.o(.constdata)
+    op_mtn                                   0x011d8108   Data          12  op_mtn.o(.constdata)
+    op_rightel                               0x011d8114   Data          12  op_rightel.o(.constdata)
+    op_shatel                                0x011d8120   Data          12  op_shatel.o(.constdata)
+    send_rec                                 0x011d812c   Data          12  send_rec.o(.constdata)
+    sndOff                                   0x011d8138   Data          12  sndOff.o(.constdata)
+    sndOn                                    0x011d8144   Data          12  sndOn.o(.constdata)
+    splash_pna                               0x011d8150   Data          12  splash_pna.o(.constdata)
+    func                                     0x011d8200   Data           4  lvgl_resource.o(.ARM.__AT_0x011D8200)
+    back_nfc_map                             0x011d8204   Data       153600  back_nfc.o(.constdata)
+    back_swipe_map                           0x011fda04   Data       153600  back_swipe.o(.constdata)
+    battery_charg_map                        0x01223204   Data        1200  battery_charg.o(.constdata)
+    op_mci_map                               0x012237bc   Data         722  op_mci.o(.constdata)
+    op_mtn_map                               0x01223a8e   Data         722  op_mtn.o(.constdata)
+    op_rightel_map                           0x01223d60   Data         722  op_rightel.o(.constdata)
+    op_shatel_map                            0x01224032   Data         800  op_shatel.o(.constdata)
+    send_rec_map                             0x01224352   Data        1323  send_rec.o(.constdata)
+    sndOff_map                               0x0122487d   Data        1200  sndOff.o(.constdata)
+    sndOn_map                                0x01224d2d   Data        1200  sndOn.o(.constdata)
+    splash_pna_map                           0x012251dd   Data       153600  splash_pna.o(.constdata)
+
+
+
+==============================================================================
+
+Memory Map of the image
+
+  Image entry point : Not specified.
+
+  Load Region LR_IROM1 (Base: 0x011d8000, Size: 0x000729e0, Max: 0x001a0000, ABSOLUTE)
+
+    Execution Region RW_IRAM1 (Base: 0x00070000, Size: 0x00000000, Max: 0x00000100, ABSOLUTE)
+
+    **** No section assigned to this execution region ****
+
+
+    Execution Region ER_IROM1 (Base: 0x011d8000, Size: 0x000729e0, Max: 0x001a0000, ABSOLUTE)
+
+    Base Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x011d8000   0x00000014   Data   RO            8    .ARM.__AT_0x011D8000  lvgl_resource.o
+    0x011d8014   0x00000088   Code   RO           29    .text               c_p.l(strcmp.o)
+    0x011d809c   0x0000003c   Code   RO            7    i.lvgl_resource_get  lvgl_resource.o
+    0x011d80d8   0x0000000c   Data   RO            2    .constdata          back_nfc.o
+    0x011d80e4   0x0000000c   Data   RO            4    .constdata          back_swipe.o
+    0x011d80f0   0x0000000c   Data   RO            6    .constdata          battery_charg.o
+    0x011d80fc   0x0000000c   Data   RO           12    .constdata          op_mci.o
+    0x011d8108   0x0000000c   Data   RO           14    .constdata          op_mtn.o
+    0x011d8114   0x0000000c   Data   RO           16    .constdata          op_rightel.o
+    0x011d8120   0x0000000c   Data   RO           18    .constdata          op_shatel.o
+    0x011d812c   0x0000000c   Data   RO           20    .constdata          send_rec.o
+    0x011d8138   0x0000000c   Data   RO           22    .constdata          sndOff.o
+    0x011d8144   0x0000000c   Data   RO           24    .constdata          sndOn.o
+    0x011d8150   0x0000000c   Data   RO           26    .constdata          splash_pna.o
+    0x011d815c   0x000000a4   PAD
+    0x011d8200   0x00000004   Data   RO            9    .ARM.__AT_0x011D8200  lvgl_resource.o
+    0x011d8204   0x00025800   Data   RO            1    .constdata          back_nfc.o
+    0x011fda04   0x00025800   Data   RO            3    .constdata          back_swipe.o
+    0x01223204   0x000004b0   Data   RO            5    .constdata          battery_charg.o
+    0x012236b4   0x00000108   Data   RO           10    .constdata          lvgl_resource.o
+    0x012237bc   0x000002d2   Data   RO           11    .constdata          op_mci.o
+    0x01223a8e   0x000002d2   Data   RO           13    .constdata          op_mtn.o
+    0x01223d60   0x000002d2   Data   RO           15    .constdata          op_rightel.o
+    0x01224032   0x00000320   Data   RO           17    .constdata          op_shatel.o
+    0x01224352   0x0000052b   Data   RO           19    .constdata          send_rec.o
+    0x0122487d   0x000004b0   Data   RO           21    .constdata          sndOff.o
+    0x01224d2d   0x000004b0   Data   RO           23    .constdata          sndOn.o
+    0x012251dd   0x00025800   Data   RO           25    .constdata          splash_pna.o
+
+
+==============================================================================
+
+Image component sizes
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+
+         0          0     153612          0          0          0   back_nfc.o
+         0          0     153612          0          0          0   back_swipe.o
+         0          0       1212          0          0          0   battery_charg.o
+        60          4        288          0          0          0   lvgl_resource.o
+         0          0        734          0          0          0   op_mci.o
+         0          0        734          0          0          0   op_mtn.o
+         0          0        734          0          0          0   op_rightel.o
+         0          0        812          0          0          0   op_shatel.o
+         0          0       1335          0          0          0   send_rec.o
+         0          0       1212          0          0          0   sndOff.o
+         0          0       1212          0          0          0   sndOn.o
+         0          0     153612          0          0          0   splash_pna.o
+
+    ----------------------------------------------------------------------
+        60          4     469276          0          0          0   Object Totals
+         0          0          0          0          0          0   (incl. Generated)
+         0          0        167          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Member Name
+
+       136          4          0          0          0          0   strcmp.o
+
+    ----------------------------------------------------------------------
+       136          4          0          0          0          0   Library Totals
+         0          0          0          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Name
+
+       136          4          0          0          0          0   c_p.l
+
+    ----------------------------------------------------------------------
+       136          4          0          0          0          0   Library Totals
+
+    ----------------------------------------------------------------------
+
+==============================================================================
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
+
+       196          8     469276          0          0          0   Grand Totals
+       196          8     469276          0          0          0   ELF Image Totals
+       196          8     469276          0          0          0   ROM Totals
+
+==============================================================================
+
+    Total RO  Size (Code + RO Data)               469472 ( 458.47kB)
+    Total RW  Size (RW Data + ZI Data)                 0 (   0.00kB)
+    Total ROM Size (Code + RO Data + RW Data)     469472 ( 458.47kB)
+
+==============================================================================
+

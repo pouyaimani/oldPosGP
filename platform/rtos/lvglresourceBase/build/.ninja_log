@@ -1,0 +1,14 @@
+# ninja log v5
+93	473	7966613787598302	CMakeFiles/lvgl.bin.dir/src/lvgl_resource.o	268a237ea31a46c5
+36	537	7966613788288255	CMakeFiles/lvgl.bin.dir/src/op_mci.o	eb9f8bf63a3905c7
+241	884	7966613789328291	CMakeFiles/lvgl.bin.dir/src/op_mtn.o	28348ead876f3672
+98	1019	7966613790408864	CMakeFiles/lvgl.bin.dir/src/battery_charg.o	569937e1939001c0
+474	1044	7966613793770165	CMakeFiles/lvgl.bin.dir/src/op_rightel.o	3228a3e2df408670
+0	1159	7966613793629851	CMakeFiles/lvgl.bin.dir/src/back_swipe.o	681382ea8f3753e1
+6	1238	7966613793589955	CMakeFiles/lvgl.bin.dir/src/back_nfc.o	266ec269be2bd78
+1026	1250	7966613796080664	CMakeFiles/lvgl.bin.dir/src/sndOff.o	49a432329e083429
+612	1286	7966613794510235	CMakeFiles/lvgl.bin.dir/src/op_shatel.o	e066ba2653e1c6c2
+932	1303	7966613795320561	CMakeFiles/lvgl.bin.dir/src/send_rec.o	608516ef7c528e0e
+1051	1339	7966613796720672	CMakeFiles/lvgl.bin.dir/src/sndOn.o	405d438f1d9a42ad
+1163	1842	7966613802141560	CMakeFiles/lvgl.bin.dir/src/splash_pna.o	f7d8f81fb93caaf4
+1844	2460	7966613806251821	lvgl.bin.elf	3af40d3f00ebedb

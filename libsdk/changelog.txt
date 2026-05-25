@@ -1,0 +1,19 @@
+Version: [1.0.8]
+Date: 2023-03-09
+
+Fix:
+1.Optimize the OTA download URL request process
+
+Version: [1.0.7]
+Date: 2023-02-14
+
+Fix:
+1.Fix the problem that the track data of the magnetic stripe card cannot be obtained
+2.Do not automatically turn off wifi when switching to gprs
+
+Version: [1.0.6]
+Date: 2023-01-05
+
+Fix:
+1.The contactless card cannot obtain the card number
+2.Get customized SN failed
